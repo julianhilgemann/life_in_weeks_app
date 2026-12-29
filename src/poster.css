@@ -19,6 +19,20 @@
     display: none;
 }
 
+/* ── Nav ── the poster carries its own title, so the app's name is only there
+   for screen readers. */
+.nav-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.nav-end {
+    grid-column: 3;
+}
+
 /* ── Stage ── */
 .stage {
     position: relative;
@@ -267,6 +281,15 @@
 }
 
 @media (max-width: 768px) {
+    /* With no title beside it, the name has room on the phone too. */
+    .brand span {
+        position: static;
+        width: auto;
+        height: auto;
+        overflow: visible;
+        clip-path: none;
+    }
+
     .app,
     .app.is-preview {
         grid-template-columns: minmax(0, 1fr);
