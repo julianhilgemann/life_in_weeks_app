@@ -1,5 +1,6 @@
 import LifeInWeeks from './LifeInWeeks'
-import './App.css'
+import './shell.css'
+import './poster.css'
 
 function App() {
   return (

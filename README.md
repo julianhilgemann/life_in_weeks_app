@@ -39,7 +39,7 @@ No account. No server. Nothing leaves your browser.
 - **Choose from 5 palettes** (Heatmap, Pastel, Basic, B&W, Full Custom) or build your own color scheme per life phase
 - **Rename and recolor life phases** — make it yours, not the default
 - **Switch between display modes**: full poster with title + legend, data-only, or pure grid
-- **Toggle dark / light mode** with a single click — both look great
+- **Toggle dark / light mode** with a single click — app and poster switch together
 - **Export as PNG** in five resolutions: HD, 2K, 4K, iPhone Pro wallpaper, or A3 print-ready
 - **Preview mode** hides all UI chrome so you see exactly what you're getting before you export
 - **Works on mobile** — the full tool, not a stripped-down version
@@ -52,7 +52,7 @@ No account. No server. Nothing leaves your browser.
 |---|---|
 | 🎨 Color palettes | 5 presets + fully custom per phase |
 | 🌙 Dark / Light mode | Full re-render, both polished |
-| 💎 Glassmorphic UI | Blur, translucency, animated background |
+| 💎 Design system | Colours, type and components from [design-system](https://github.com/julianhilgemann/design-system) |
 | 📱 Mobile-first | Responsive sidebar → bottom bar |
 | 🔭 Preview mode | Full-screen, chrome-free poster view |
 | 📤 Export | HD / 2K / 4K / iPhone / A3 — lossless PNG |
@@ -62,15 +62,15 @@ No account. No server. Nothing leaves your browser.
 
 ## Stack
 
-Single-file React component. Canvas API for rendering. No UI libraries, no backend, no build opinions.
+React and the Canvas API for rendering. No UI libraries, no backend. The look comes from my [design-system](https://github.com/julianhilgemann/design-system), included as a git submodule: `vite.config.js` writes its tokens into the page, `src/shell.css` adds the panel and form controls, and the poster is drawn in the same colours.
 
 ---
 
 ## Run Locally
 
 ```bash
-git clone https://github.com/julianhilgemann/lifeinweeks.git
-cd lifeinweeks
+git clone --recurse-submodules https://github.com/julianhilgemann/life_in_weeks_app.git
+cd life_in_weeks_app
 npm install
 npm run dev
 ```
